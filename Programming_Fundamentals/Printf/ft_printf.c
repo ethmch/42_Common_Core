@@ -12,6 +12,22 @@
 
 #include "ft_printf.h"
 
+int     ft_print_in_hexa(unsigned long n, char c)
+{
+        char    *hexa_base;
+        int             size;
+
+        if (c == 'X')
+                hexa_base = "0123456789ABCDEF";
+        if (c == 'x')
+                hexa_base = "0123456789abcdef";
+        size = 0;
+        if (n >= 16)
+                size += ft_put_in_hexa(n / 16, c);
+        size += ft_putchar(hexa_base[n % 16]);
+        return (size);
+}
+
 static int	ft_put_params(char c, va_list *ap)
 {
 	int	size;
@@ -28,7 +44,7 @@ static int	ft_put_params(char c, va_list *ap)
 	if (c == 'u')
 		size += ft_putnbr(va_arg(*ap, unsigned int));
 	if (c == 'x' || c == 'X')
-		size += ft_put_in_hexa(va_arg(*ap, unsigned int), c);
+		size += ft_print_in_hexa(va_arg(*ap, unsigned int), c);
 	if (c == '%')
 		size += ft_putchar('%');
 	return (size);
@@ -62,6 +78,7 @@ int	ft_printf(const char *format, ...)
 	va_end(ap);
 	return (size);
 }
+
 /*
 #include <stdio.h>
 #include <limits.h>

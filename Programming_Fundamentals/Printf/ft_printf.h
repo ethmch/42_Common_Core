@@ -22,6 +22,6 @@ int		ft_putchar(int c);
 int		ft_putstr(char *s);
 int		ft_putnbr(long n);
 int		ft_putptr(void	*p);
-int		ft_put_in_hexa(unsigned long n, char c);
+int		ft_print_in_hexa(unsigned long n, char c);
 
 #endif

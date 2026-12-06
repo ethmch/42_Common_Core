@@ -38,8 +38,7 @@ the next argument, and returns the number of characters written.
 |---|---|
 | `ft_printf.h` | prototypes used in the function |
 | `ft_printf.c` | `ft_printf` and the static dispatcher `ft_put_params` |
-| `ft_putft.c` | the four print helpers, each returning what it wrote |
-| `ft_hexa.c` | used to print numbers in hexadecimal base |
+| `ft_printf_utils.c` | the four print helpers, each returning what it wrote |
 
 ### Technical choices
 

@@ -67,6 +67,6 @@ int	ft_putptr(void *p)
 	ptr = (unsigned long) p;
 	size += ft_putchar('0');
 	size += ft_putchar('x');
-	size += ft_put_in_hexa(ptr, 'x');
+	size += ft_print_in_hexa(ptr, 'x');
 	return (size);
 }

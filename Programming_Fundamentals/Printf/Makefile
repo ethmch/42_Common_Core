@@ -1,7 +1,7 @@
 NAME = libftprintf.a
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
-SRC = ft_printf.c ft_putft.c ft_hexa.c
+SRC = ft_printf.c ft_printf_utils.c
 OBJ = $(SRC:.c=.o)
 
 all: $(NAME)
