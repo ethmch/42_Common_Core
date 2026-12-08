@@ -6,7 +6,7 @@
 /*   By: emechali <emechali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 15:46:11 by emechali          #+#    #+#             */
-/*   Updated: 2026/11/24 17:39:30 by emechali         ###   ########.fr       */
+/*   Updated: 2026/12/02 18:31:51 by emechali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,16 +37,15 @@ char	*get_next_line(int fd)
 	line = ft_rest(line, final_line);
 	return (final_line);
 }
-/*
+
 #include <stdio.h>
 #include <fcntl.h>
 int	main()
 {
 	int		fd;
 	char	*line;
-
-	printf("BUFFER_SIZE : %ld\n", (long)BUFFER_SIZE);
-	fd = open("test.txt", O_RDONLY);
+	
+	fd = open("t.txt", O_RDONLY);
 	line = get_next_line(fd);
 	while (line)
 	{
@@ -56,4 +55,4 @@ int	main()
 	}
 	close(fd);
 }
-*/
+
