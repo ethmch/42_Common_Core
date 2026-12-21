@@ -6,7 +6,7 @@
 /*   By: emechali <emechali@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 11:29:44 by emechali          #+#    #+#             */
-/*   Updated: 2026/11/27 14:41:50 by emechali         ###   ########.fr       */
+/*   Updated: 2026/12/21 18:42:42 by emechali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ int     ft_print_in_hexa(unsigned long n, char c)
                 hexa_base = "0123456789abcdef";
         size = 0;
         if (n >= 16)
-                size += ft_put_in_hexa(n / 16, c);
+                size += ft_print_in_hexa(n / 16, c);
         size += ft_putchar(hexa_base[n % 16]);
         return (size);
 }
